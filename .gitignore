@@ -1,0 +1,11 @@
+.gradle/
+.idea/
+build/
+app/build/
+local.properties
+gradle.properties
+*.iml
+.DS_Store
+*.pptx
+*.mov
+*.zip
